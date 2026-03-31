@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  background-image: url(./img/thumb-1920-1226333.jpg);
+  background-size: cover;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: black;
+}
+
+.card {
+  backdrop-filter: blur(8px);
+  padding: 30px;
+  border-radius: 30px;
+  width: 300px;
+  text-align: center;
+}
+
+.toggle {
+  display: flex;
+  background:#9BACB6;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.toggle button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border: 1px solid #324C5D;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  background-color: #9BACB6;
+  border: 1px solid #9BACB6;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: #324C5D;
+  color: white;
+  cursor: pointer;
+}
+
+.option {
+  background: #eee;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
